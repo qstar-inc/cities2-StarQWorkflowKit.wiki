@@ -20,7 +20,7 @@ First, copy the application exe to a new empty folder; this will be your project
 Next, run the application. You'll be prompted if you want to create the `Properties` and `content` folder. Press `Y` (case insensitive) on your keyboard and press `Enter`.
 Follow the on-screen instruction on the application window and edit the `PublishConfiguration.xml` file as needed.
 
-If you're updating an already published mod (using APC or VS), you should already have a `Properties` folder. You can exit the application and replace the files inside the `Properties` folder with your own thumbnail, screenshot images, and edit the `PublishConfiguration.xml`.
+If you're updating an already published mod (using APC or VS), you should already have a `Properties` folder. You can exit the application and replace the files inside the `Properties` folder with your own thumbnail, screenshot images, and edit the `PublishConfiguration.xml`. The `PublishConfiguration.xml` file can be edited using any text editor, even Notepad.
 
 Remember,
 - ModID is 0 for new mod; existing mod id for existing mods.

@@ -15,7 +15,7 @@ The application requires the Modding Toolkit to be installed from the game.
 You don't need to provide any login information, your current game login will be used as the only authentication automatically.
 
 ## Using the application to upload to PDX Mods
-First copy the application exe to a new empty folder; this will be your project folder. Make sure that folder is not inside Cities Skylines II AppData folders.
+First, copy the application exe to a new empty folder; this will be your project folder. Make sure that folder is not inside Cities Skylines II AppData folders.
 
 Next, run the application. You'll be prompted if you want to create the `Properties` and `content` folder. Press `Y` (cas insensitive) on your keyboard and press `Enter`.
 Follow the on-screen instruction on the application window and edit the `PublishConfiguration.xml` file as needed.
@@ -33,7 +33,7 @@ Remember,
 - Each of your `.cok` file should have an accompanying `.cok.cid` file
 
 After saving the edited `PublishConfiguration.xml` file, open the `content` folder and place your files inside. Everything in the `content` folder will be uploaded to PDX Mods.
-After placing the files, relaunch the application again from the project folder which now has the `content` and `Properties` folder. You'll be prompted to double check everything again and press `Y`->`Enter` to proceed. You'll be prompted one file time after validating your `PublishConfiguration.xml`. After pressing `Y` then `Enter` again, your mod will start uploading and you'll see logs from Paradox Mods.
+After placing the files, relaunch the application again from the project folder which now has the `content` and `Properties` folder. You'll be prompted to double check everything again and press `Y` then `Enter` to proceed. You'll be prompted one file time after validating your `PublishConfiguration.xml`. After pressing `Y` then `Enter` again, your mod will start uploading and you'll see logs from Paradox Mods.
 
 Once successful, you'll receive a mod ID for uploading a new mod. You will need to use that mod ID on your `PublishConfiguration` to update your mod later. You can find the ID on your Paradox Mod page too.
 Soon after, you'll receive a mail on your connected email address from Paradox Mods confirming that your mod has been published/updated.

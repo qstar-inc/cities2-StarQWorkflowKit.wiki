@@ -17,7 +17,7 @@ You don't need to provide any login information, your current game login will be
 ## Using the application to upload to PDX Mods
 First, copy the application exe to a new empty folder; this will be your project folder. Make sure that folder is not inside Cities Skylines II AppData folders.
 
-Next, run the application. You'll be prompted if you want to create the `Properties` and `content` folder. Press `Y` (cas insensitive) on your keyboard and press `Enter`.
+Next, run the application. You'll be prompted if you want to create the `Properties` and `content` folder. Press `Y` (case insensitive) on your keyboard and press `Enter`.
 Follow the on-screen instruction on the application window and edit the `PublishConfiguration.xml` file as needed.
 
 If you're updating an already published mod (using APC or VS), you should already have a `Properties` folder. You can exit the application and replace the files inside the `Properties` folder with your own thumbnail, screenshot images, and edit the `PublishConfiguration.xml`.

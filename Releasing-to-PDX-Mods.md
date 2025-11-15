@@ -33,9 +33,13 @@ Remember,
 - Each of your `.cok` file should have an accompanying `.cok.cid` file
 
 After saving the edited `PublishConfiguration.xml` file, open the `content` folder and place your files inside. Everything in the `content` folder will be uploaded to PDX Mods.
-After placing the files, relaunch the application again from the project folder which now has the `content` and `Properties` folder. You'll be prompted to double check everything again and press `Y` then `Enter` to proceed. You'll be prompted one file time after validating your `PublishConfiguration.xml`. After pressing `Y` then `Enter` again, your mod will start uploading and you'll see logs from Paradox Mods.
+
+After placing the files, relaunch the application again from the project folder which now has the `content` and `Properties` folder. You'll be prompted to double check everything again and press `Y` then `Enter` to proceed. You'll be prompted one final time after validating your `PublishConfiguration.xml`. 
+
+After pressing `Y` then `Enter` again, your mod will start uploading and you'll see logs from Paradox Mods.
 
 Once successful, you'll receive a mod ID for uploading a new mod. You will need to use that mod ID on your `PublishConfiguration` to update your mod later. You can find the ID on your Paradox Mod page too.
+
 Soon after, you'll receive a mail on your connected email address from Paradox Mods confirming that your mod has been published/updated.
 
 That's all. Next time, it'll be much easier. Enjoy!
